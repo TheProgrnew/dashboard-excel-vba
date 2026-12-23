@@ -1,0 +1,7 @@
+# Arquivos temporários do Excel
+~$*
+
+# Arquivos temporários e cópias automáticas
+*.tmp
+*.temp
+*.xlk
